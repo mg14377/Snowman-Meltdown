@@ -1,7 +1,7 @@
 import random
 from ascii_art import STAGES
 
-MAX_MISTAKES = len(STAGES) - 1  # maximale Fehler = Anzahl der ASCII-Stufen minus 1
+MAX_MISTAKES = len(STAGES) - 1  # max Fehler
 
 WORDS = ["python", "git", "github", "snowman", "meltdown"]
 
@@ -23,7 +23,7 @@ def display_game_state(mistakes, secret_word, guessed_letters):
             display_word += letter + " "
         else:
             display_word += "_ "
-    print("Word:", display_word.strip())
+    print("Word:", display_word.strip()) # zeigt aktuelle Buchstaben
 
     print("\n" + "-" * 20 + "\n")  # Trennlinie unten
 
